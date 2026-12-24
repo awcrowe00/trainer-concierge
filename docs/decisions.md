@@ -20,3 +20,8 @@ typo and uploads again, the hash differs and every other row would count twice.
 
 Decision:
 Why:
+
+## 12/24/16
+| Decision | Why | Cost |
+|---|---|---|
+| We have to use npm  ci to set up the project| My tests passed locally but failed in CI, because the lockfile was missing Linux dependencies | We need to use a larger package-lock.json file
