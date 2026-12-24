@@ -6,8 +6,8 @@ const truck = { singular: "truck", plural: "trucks", weightLb: 4_500 };
 const bus = { singular: "bus", plural: "buses", weightLb: 25_000 };
 const objects: readonly ComparisonObject[] = Object.freeze([truck, bus, piano]); // unsorted on purpose
 
-// Delete ".skip" when you start.
-describe.skip("pickComparison", () => {
+
+describe("pickComparison", () => {
   it("uses the heaviest object that fits", () => {
     expect(pickComparison(5_000, objects)).toEqual({ object: truck, count: 1 });
   });

@@ -10,7 +10,6 @@ export const OBJECTS: ComparisonObject[] = [
 ];
 
 /**
- * YOUR TURN. Pick the object to compare a client's monthly total with.
  *
  * Rules (each has a test in comparison.test.ts):
  *  1. Use the heaviest object that weighs no more than the total.
@@ -18,13 +17,20 @@ export const OBJECTS: ComparisonObject[] = [
  *  3. Return null if nothing fits, or if the total isn't a finite number.
  *  4. Don't assume `objects` is sorted, and don't modify it.
  *
- * Until this is written it returns null, and the text simply leaves the comparison out.
  */
 export function pickComparison(
   totalLb: number,
   objects: readonly ComparisonObject[] = OBJECTS,
 ): Comparison | null {
-  void totalLb;
-  void objects;
-  return null;
+  if (!Number.isFinite(totalLb)) return null;
+
+  let best: ComparisonObject | null = null;
+  for (const object of objects) {
+    const fits = object.weightLb <= totalLb;
+    const heavier = best === null || object.weightLb >= best.weightLb;
+    if (fits && heavier) best = object;
+  }
+
+  if (best === null) return null;
+  return { object: best, count: Math.floor(totalLb / best.weightLb) };
 }
