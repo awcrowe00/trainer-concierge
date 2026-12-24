@@ -1,0 +1,631 @@
+date,client,exercise,sets,reps,weight,unit
+2026-06-01,Marcus Reed,Deadlift,3,9,225,lb
+2026-06-01,Marcus Reed,Overhead Press,3,8,95,lb
+2026-06-01,Marcus Reed,Barbell Row,3,10,135,lb
+2026-06-01,Marcus Reed,Pull-up,3,9,,lb
+2026-06-03,Marcus Reed,Deadlift,3,10,225,lb
+2026-06-03,Marcus Reed,Overhead Press,4,9,95,lb
+2026-06-03,Marcus Reed,Barbell Row,4,9,135,lb
+2026-06-03,Marcus Reed,Pull-up,4,12,,lb
+2026-06-04,Maya Chen,Back Squat,3,11,95,lb
+2026-06-04,Maya Chen,Bench Press,4,10,65,lb
+2026-06-04,Maya Chen,Romanian Deadlift,4,12,95,lb
+2026-06-04,Maya Chen,Push-up,3,10,,lb
+2026-06-05,Marcus Reed,Deadlift,4,8,225,lb
+2026-06-05,Marcus Reed,Overhead Press,4,12,95,lb
+2026-06-05,Marcus Reed,Barbell Row,3,11,135,lb
+2026-06-05,Marcus Reed,Pull-up,3,11,,lb
+2026-06-06,Sofia Alvarez,Goblet Squat,3,9,15,kg
+2026-06-06,Sofia Alvarez,Hip Thrust,4,9,50,kg
+2026-06-06,Sofia Alvarez,Lat Pulldown,3,9,35,kg
+2026-06-06,Sofia Alvarez,Lunge,4,10,,kg
+2026-06-31,Maya Chen,Back Squat,3,10,95,lb
+2026-06-08,Maya Chen,Back Squat,3,9,95,lb
+2026-06-08,Maya Chen,Bench Press,4,8,65,lb
+2026-06-08,Maya Chen,Romanian Deadlift,3,10,95,lb
+2026-06-08,Maya Chen,Push-up,4,12,,lb
+2026-06-08,Marcus Reed,Deadlift,3,8,225,lb
+2026-06-08,Marcus Reed,Overhead Press,3,12,95,lb
+2026-06-08,Marcus Reed,Barbell Row,4,11,135,lb
+2026-06-08,Marcus Reed,Pull-up,3,10,,lb
+2026-06-09,Sofia Alvarez,Goblet Squat,4,12,15,kg
+2026-06-09,Sofia Alvarez,Hip Thrust,3,8,50,kg
+2026-06-09,Sofia Alvarez,Lat Pulldown,4,8,35,kg
+2026-06-09,Sofia Alvarez,Lunge,3,9,,kg
+2026-06-10,Marcus Reed,Deadlift,3,10,225,lb
+2026-06-10,Marcus Reed,Overhead Press,4,12,95,lb
+2026-06-10,Marcus Reed,Barbell Row,3,11,135,lb
+2026-06-10,Marcus Reed,Pull-up,4,11,,lb
+2026-06-11,Maya Chen,Back Squat,3,10,95,lb
+2026-06-11,Maya Chen,Bench Press,3,10,65,lb
+2026-06-11,Maya Chen,Romanian Deadlift,3,9,95,lb
+2026-06-11,Maya Chen,Push-up,3,12,,lb
+2026-06-12,Marcus Reed,Deadlift,3,12,225,lb
+2026-06-12,Marcus Reed,Overhead Press,3,9,95,lb
+2026-06-12,Marcus Reed,Barbell Row,3,9,135,lb
+2026-06-12,Marcus Reed,Pull-up,3,10,,lb
+2026-06-13,Sofia Alvarez,Goblet Squat,4,10,15,kg
+2026-06-13,Sofia Alvarez,Hip Thrust,3,8,50,kg
+2026-06-13,Sofia Alvarez,Lat Pulldown,3,9,35,kg
+2026-06-13,Sofia Alvarez,Lunge,3,12,,kg
+2026-06-15,Maya Chen,Back Squat,3,9,95,lb
+2026-06-15,Maya Chen,Bench Press,3,9,65,lb
+2026-06-15,Maya Chen,Romanian Deadlift,3,11,95,lb
+2026-06-15,Maya Chen,Push-up,3,8,,lb
+2026-06-15,Marcus Reed,Deadlift,3,10,225,lb
+2026-06-15,Marcus Reed,Overhead Press,4,10,95,lb
+2026-06-15,Marcus Reed,Barbell Row,4,12,135,lb
+2026-06-15,Marcus Reed,Pull-up,3,8,,lb
+2026-06-16,Sofia Alvarez,Goblet Squat,3,9,15,kg
+2026-06-16,Sofia Alvarez,Hip Thrust,3,9,50,kg
+2026-06-16,Sofia Alvarez,Lat Pulldown,3,9,35,kg
+2026-06-16,Sofia Alvarez,Lunge,4,12,,kg
+2026-06-17,Marcus Reed,Deadlift,3,10,225,lb
+2026-06-17,Marcus Reed,Overhead Press,3,8,95,lb
+2026-06-17,Marcus Reed,Barbell Row,3,9,135,lb
+2026-06-17,Marcus Reed,Pull-up,4,8,,lb
+2026-06-18,Maya Chen,Back Squat,3,10,95,lb
+2026-06-18,Maya Chen,Bench Press,3,10,65,lb
+2026-06-18,Maya Chen,Romanian Deadlift,3,9,95,lb
+2026-06-18,Maya Chen,Push-up,3,10,,lb
+2026-06-19,Marcus Reed,Deadlift,3,9,225,lb
+2026-06-19,Marcus Reed,Overhead Press,4,11,95,lb
+2026-06-19,Marcus Reed,Barbell Row,3,8,135,lb
+2026-06-19,Marcus Reed,Pull-up,3,10,,lb
+2026-06-20,Sofia Alvarez,Goblet Squat,3,12,15,kg
+2026-06-20,Sofia Alvarez,Hip Thrust,3,11,50,kg
+2026-07-10,Marcus Reed,Deadlift,3,8-10,225,lb
+2026-06-20,Sofia Alvarez,Lat Pulldown,4,10,35,kg
+2026-06-20,Sofia Alvarez,Lunge,4,12,,kg
+2026-06-22,Maya Chen,Back Squat,3,9,95,lb
+2026-06-22,Maya Chen,Bench Press,3,11,65,lb
+2026-06-22,Maya Chen,Romanian Deadlift,3,8,95,lb
+2026-06-22,Maya Chen,Push-up,3,12,,lb
+2026-06-22,Marcus Reed,Deadlift,4,9,225,lb
+2026-06-22,Marcus Reed,Overhead Press,4,10,95,lb
+2026-06-22,Marcus Reed,Barbell Row,4,10,135,lb
+2026-06-22,Marcus Reed,Pull-up,4,11,,lb
+2026-06-23,Sofia Alvarez,Goblet Squat,4,9,15,kg
+2026-06-23,Sofia Alvarez,Hip Thrust,3,10,50,kg
+2026-06-23,Sofia Alvarez,Lat Pulldown,3,10,35,kg
+2026-06-23,Sofia Alvarez,Lunge,3,11,,kg
+2026-06-24,Marcus Reed,Deadlift,3,10,225,lb
+2026-06-24,Marcus Reed,Overhead Press,4,11,95,lb
+2026-06-24,Marcus Reed,Barbell Row,4,10,135,lb
+2026-06-24,Marcus Reed,Pull-up,3,9,,lb
+2026-06-25,Maya Chen,Back Squat,4,12,95,lb
+2026-06-25,Maya Chen,Bench Press,3,11,65,lb
+2026-06-25,Maya Chen,Romanian Deadlift,3,8,95,lb
+2026-06-25,Maya Chen,Push-up,3,11,,lb
+2026-06-26,Marcus Reed,Deadlift,3,9,225,lb
+2026-06-26,Marcus Reed,Overhead Press,4,10,95,lb
+2026-06-26,Marcus Reed,Barbell Row,3,12,135,lb
+2026-06-26,Marcus Reed,Pull-up,3,8,,lb
+2026-06-27,Sofia Alvarez,Goblet Squat,3,10,15,kg
+2026-06-27,Sofia Alvarez,Hip Thrust,3,9,50,kg
+2026-06-27,Sofia Alvarez,Lat Pulldown,3,12,35,kg
+2026-06-27,Sofia Alvarez,Lunge,3,10,,kg
+2026-06-29,Marcus Reed,Deadlift,4,11,225,lb
+2026-06-29,Marcus Reed,Overhead Press,4,10,95,lb
+2026-06-29,Marcus Reed,Barbell Row,3,12,135,lb
+2026-06-29,Marcus Reed,Pull-up,3,12,,lb
+2026-06-30,Sofia Alvarez,Goblet Squat,3,10,15,kg
+2026-06-30,Sofia Alvarez,Hip Thrust,3,8,50,kg
+2026-06-30,Sofia Alvarez,Lat Pulldown,4,10,35,kg
+2026-06-30,Sofia Alvarez,Lunge,3,10,,kg
+2026-07-01,Marcus Reed,Deadlift,3,10,230,lb
+2026-07-01,Marcus Reed,Overhead Press,3,8,95,lb
+2026-07-01,Marcus Reed,Barbell Row,3,12,140,lb
+2026-07-01,Marcus Reed,Pull-up,3,10,,lb
+2026-07-03,Marcus Reed,Deadlift,3,12,230,lb
+2026-07-03,Marcus Reed,Overhead Press,3,9,95,lb
+2026-07-03,Marcus Reed,Barbell Row,3,11,140,lb
+2026-07-03,Marcus Reed,Pull-up,3,9,,lb
+2026-07-06,Maya Chen,Back Squat,3,12,100,lb
+2026-07-06,Maya Chen,Bench Press,3,12,70,lb
+2026-07-06,Maya Chen,Romanian Deadlift,4,10,100,lb
+2026-07-06,Maya Chen,Push-up,4,9,,lb
+2026-07-06,Marcus Reed,Deadlift,3,11,230,lb
+2026-07-06,Marcus Reed,Overhead Press,3,9,95,lb
+2026-07-06,Marcus Reed,Barbell Row,3,11,140,lb
+2026-07-06,Marcus Reed,Pull-up,3,10,,lb
+2026-07-07,Sofia Alvarez,Goblet Squat,3,9,17.5,kg
+2026-07-07,Sofia Alvarez,Hip Thrust,4,11,52.5,kg
+2026-07-07,Sofia Alvarez,Lat Pulldown,4,9,35,kg
+2026-07-07,Sofia Alvarez,Lunge,4,11,,kg
+2026-07-09,Maya Chen,Back Squat,3,8,100,lb
+2026-07-09,Maya Chen,Bench Press,3,9,70,lb
+2026-07-09,Maya Chen,Romanian Deadlift,3,12,100,lb
+2026-07-09,Maya Chen,Push-up,4,8,,lb
+2026-07-10,Marcus Reed,Deadlift,3,12,230,lb
+2026-07-10,Marcus Reed,Overhead Press,3,8,95,lb
+2026-07-10,Marcus Reed,Barbell Row,3,9,140,lb
+2026-07-10,Marcus Reed,Pull-up,4,8,,lb
+2026-07-11,Sofia Alvarez,Goblet Squat,4,9,17.5,kg
+2026-07-11,Sofia Alvarez,Hip Thrust,3,8,52.5,kg
+2026-07-11,Sofia Alvarez,Lat Pulldown,4,11,35,kg
+2026-07-11,Sofia Alvarez,Lunge,3,8,,kg
+2026-07-13,Maya Chen,Back Squat,3,10,100,lb
+2026-07-13,Maya Chen,Bench Press,3,12,70,lb
+2026-07-13,Maya Chen,Romanian Deadlift,4,11,100,lb
+2026-07-13,Maya Chen,Push-up,4,10,,lb
+2026-07-13,Marcus Reed,Deadlift,4,10,230,lb
+2026-07-13,Marcus Reed,Overhead Press,3,11,95,lb
+2026-07-13,Marcus Reed,Barbell Row,4,11,140,lb
+2026-07-13,Marcus Reed,Pull-up,3,10,,lb
+2026-07-14,Sofia Alvarez,Goblet Squat,3,11,17.5,kg
+2026-07-14,Sofia Alvarez,Hip Thrust,3,12,52.5,kg
+2026-07-14,Sofia Alvarez,Lat Pulldown,3,10,35,kg
+2026-07-14,Sofia Alvarez,Lunge,3,8,,kg
+2026-07-15,Marcus Reed,Deadlift,3,12,230,lb
+2026-07-15,Marcus Reed,Overhead Press,3,11,95,lb
+2026-07-15,Marcus Reed,Barbell Row,3,8,140,lb
+2026-07-15,Marcus Reed,Pull-up,3,10,,lb
+2026-07-16,Maya Chen,Back Squat,3,9,100,lb
+2026-07-16,Maya Chen,Bench Press,3,8,70,lb
+2026-07-16,Maya Chen,Romanian Deadlift,4,9,100,lb
+2026-07-16,Maya Chen,Push-up,3,11,,lb
+2026-07-17,Marcus Reed,Deadlift,3,9,230,lb
+2026-07-17,Marcus Reed,Overhead Press,3,10,95,lb
+2026-07-17,Marcus Reed,Barbell Row,3,9,140,lb
+2026-07-17,Marcus Reed,Pull-up,3,11,,lb
+2026-07-18,Sofia Alvarez,Goblet Squat,4,12,17.5,kg
+2026-07-18,Sofia Alvarez,Hip Thrust,3,12,52.5,kg
+2026-07-18,Sofia Alvarez,Lat Pulldown,3,12,35,kg
+2026-07-18,Sofia Alvarez,Lunge,3,9,,kg
+2026-07-20,Maya Chen,Back Squat,3,11,100,lb
+2026-07-20,Maya Chen,Bench Press,3,12,70,lb
+2026-07-20,Maya Chen,Romanian Deadlift,3,8,100,lb
+2026-07-20,Maya Chen,Push-up,4,9,,lb
+2026-07-20,Marcus Reed,Deadlift,3,11,230,lb
+2026-07-20,Marcus Reed,Overhead Press,3,9,95,lb
+2026-07-20,Marcus Reed,Barbell Row,3,12,140,lb
+2026-07-20,Marcus Reed,Pull-up,4,9,,lb
+2026-07-21,Sofia Alvarez,Goblet Squat,3,10,17.5,kg
+2026-07-21,Sofia Alvarez,Hip Thrust,4,9,52.5,kg
+2026-07-21,Sofia Alvarez,Lat Pulldown,3,11,35,kg
+2026-07-21,Sofia Alvarez,Lunge,3,10,,kg
+2026-07-22,Marcus Reed,Deadlift,4,9,230,lb
+2026-07-22,Marcus Reed,Overhead Press,3,11,95,lb
+2026-07-22,Marcus Reed,Barbell Row,3,8,140,lb
+2026-07-22,Marcus Reed,Pull-up,4,9,,lb
+2026-07-23,Maya Chen,Back Squat,3,12,100,lb
+2026-07-23,Maya Chen,Bench Press,3,10,70,lb
+2026-07-23,Maya Chen,Romanian Deadlift,3,8,100,lb
+2026-07-23,Maya Chen,Push-up,3,9,,lb
+2026-07-24,Marcus Reed,Deadlift,3,8,230,lb
+2026-07-24,Marcus Reed,Overhead Press,4,10,95,lb
+2026-07-24,Marcus Reed,Barbell Row,3,10,140,lb
+2026-07-24,Marcus Reed,Pull-up,4,12,,lb
+2026-07-25,Sofia Alvarez,Goblet Squat,3,11,17.5,kg
+2026-07-25,Sofia Alvarez,Hip Thrust,3,9,52.5,kg
+2026-07-25,Sofia Alvarez,Lat Pulldown,4,8,35,kg
+2026-07-25,Sofia Alvarez,Lunge,3,9,,kg
+2026-07-27,Maya Chen,Back Squat,3,10,100,lb
+2026-07-27,Maya Chen,Bench Press,3,8,70,lb
+2026-07-27,Maya Chen,Romanian Deadlift,3,9,100,lb
+2026-07-27,Maya Chen,Push-up,3,8,,lb
+2026-07-27,Marcus Reed,Deadlift,4,12,230,lb
+2026-07-27,Marcus Reed,Overhead Press,3,12,95,lb
+2026-07-27,Marcus Reed,Barbell Row,3,12,140,lb
+2026-07-27,Marcus Reed,Pull-up,4,9,,lb
+2026-07-28,Sofia Alvarez,Goblet Squat,4,10,17.5,kg
+2026-07-28,Sofia Alvarez,Hip Thrust,3,11,52.5,kg
+2026-07-28,Sofia Alvarez,Lat Pulldown,4,8,35,kg
+2026-07-28,Sofia Alvarez,Lunge,3,9,,kg
+2026-07-29,Marcus Reed,Deadlift,3,9,230,lb
+2026-07-29,Marcus Reed,Overhead Press,4,10,95,lb
+2026-07-29,Marcus Reed,Barbell Row,4,9,140,lb
+2026-07-29,Marcus Reed,Pull-up,3,10,,lb
+2026-07-30,Maya Chen,Back Squat,3,11,100,lb
+2026-07-30,Maya Chen,Bench Press,3,11,70,lb
+2026-07-30,Maya Chen,Romanian Deadlift,3,11,100,lb
+2026-07-30,Maya Chen,Push-up,3,12,,lb
+2026-07-31,Marcus Reed,Deadlift,3,12,230,lb
+2026-07-31,Marcus Reed,Overhead Press,3,12,95,lb
+2026-07-31,Marcus Reed,Barbell Row,4,11,140,lb
+2026-07-31,Marcus Reed,Pull-up,4,12,,lb
+2026-08-01,Sofia Alvarez,Goblet Squat,3,9,17.5,kg
+2026-08-01,Sofia Alvarez,Hip Thrust,4,9,52.5,kg
+2026-08-01,Sofia Alvarez,Lat Pulldown,3,12,37.5,kg
+2026-08-01,Sofia Alvarez,Lunge,3,12,,kg
+2026-08-03,Maya Chen,Back Squat,3,12,105,lb
+2026-08-03,Maya Chen,Bench Press,3,11,70,lb
+2026-08-03,Maya Chen,Romanian Deadlift,3,8,105,lb
+2026-08-03,Maya Chen,Push-up,3,12,,lb
+2026-08-03,Marcus Reed,Deadlift,4,11,235,lb
+2026-08-03,Marcus Reed,Overhead Press,4,11,100,lb
+2026-08-03,Marcus Reed,Barbell Row,3,10,140,lb
+2026-08-03,Marcus Reed,Pull-up,3,12,,lb
+2026-08-04,Sofia Alvarez,Goblet Squat,4,11,17.5,kg
+2026-08-04,Sofia Alvarez,Hip Thrust,3,10,52.5,kg
+2026-08-04,Sofia Alvarez,Lat Pulldown,3,10,37.5,kg
+2026-08-04,Sofia Alvarez,Lunge,3,11,,kg
+2026-08-05,Marcus Reed,Deadlift,4,11,235,lb
+2026-08-05,Marcus Reed,Overhead Press,3,8,100,lb
+2026-08-05,Marcus Reed,Barbell Row,3,9,140,lb
+2026-08-05,Marcus Reed,Pull-up,4,10,,lb
+2026-08-06,Maya Chen,Back Squat,3,8,105,lb
+2026-08-06,Maya Chen,Bench Press,3,8,70,lb
+2026-08-06,Maya Chen,Romanian Deadlift,3,11,105,lb
+2026-08-06,Maya Chen,Push-up,3,8,,lb
+2026-08-07,Marcus Reed,Deadlift,4,11,235,lb
+2026-08-07,Marcus Reed,Overhead Press,4,8,100,lb
+2026-08-07,Marcus Reed,Barbell Row,4,9,140,lb
+2026-08-07,Marcus Reed,Pull-up,3,8,,lb
+2026-08-10,Maya Chen,Back Squat,3,11,105,lb
+2026-08-10,Maya Chen,Bench Press,3,11,70,lb
+2026-08-10,Maya Chen,Romanian Deadlift,4,8,105,lb
+2026-08-10,Maya Chen,Push-up,3,12,,lb
+2026-08-10,Marcus Reed,Deadlift,3,11,235,lb
+2026-08-10,Marcus Reed,Overhead Press,3,11,100,lb
+2026-08-10,Marcus Reed,Barbell Row,4,10,140,lb
+2026-08-10,Marcus Reed,Pull-up,3,10,,lb
+2026-08-11,Sofia Alvarez,Goblet Squat,3,11,17.5,kg
+2026-08-11,Sofia Alvarez,Hip Thrust,4,10,52.5,kg
+2026-08-11,Sofia Alvarez,Lat Pulldown,3,11,37.5,kg
+2026-08-11,Sofia Alvarez,Lunge,3,12,,kg
+2026-08-12,Marcus Reed,Deadlift,3,9,235,lb
+2026-08-12,Marcus Reed,Overhead Press,3,12,100,lb
+2026-08-12,Marcus Reed,Barbell Row,4,9,140,lb
+2026-08-12,Marcus Reed,Pull-up,3,11,,lb
+2026-08-13,Maya Chen,Back Squat,3,11,105,lb
+2026-08-13,Maya Chen,Bench Press,3,12,70,lb
+2026-08-13,Maya Chen,Romanian Deadlift,3,10,105,lb
+2026-08-13,Maya Chen,Push-up,3,9,,lb
+2026-08-14,Marcus Reed,Deadlift,4,8,235,lb
+2026-08-14,Marcus Reed,Overhead Press,3,10,100,lb
+2026-08-14,Marcus Reed,Barbell Row,3,9,140,lb
+2026-08-14,Marcus Reed,Pull-up,3,12,,lb
+2026-08-15,Sofia Alvarez,Goblet Squat,3,11,17.5,kg
+2026-08-15,Sofia Alvarez,Hip Thrust,3,8,52.5,kg
+2026-08-15,Sofia Alvarez,Lat Pulldown,3,10,37.5,kg
+2026-08-15,Sofia Alvarez,Lunge,3,11,,kg
+2026-08-17,Maya Chen,Back Squat,4,9,105,lb
+2026-08-17,Maya Chen,Bench Press,3,12,70,lb
+2026-08-17,Maya Chen,Romanian Deadlift,3,8,105,lb
+2026-08-17,Maya Chen,Push-up,4,9,,lb
+2026-08-17,Marcus Reed,Deadlift,4,11,235,lb
+2026-08-17,Marcus Reed,Overhead Press,3,10,100,lb
+2026-08-17,Marcus Reed,Barbell Row,3,11,140,lb
+2026-08-17,Marcus Reed,Pull-up,3,11,,lb
+2026-08-19,Marcus Reed,Deadlift,3,10,235,lb
+2026-08-19,Marcus Reed,Overhead Press,3,11,100,lb
+2026-08-19,Marcus Reed,Barbell Row,3,12,140,lb
+2026-08-19,Marcus Reed,Pull-up,3,12,,lb
+2026-08-21,Marcus Reed,Deadlift,3,11,235,lb
+2026-08-21,Marcus Reed,Overhead Press,3,11,100,lb
+2026-08-21,Marcus Reed,Barbell Row,3,12,140,lb
+2026-08-21,Marcus Reed,Pull-up,3,8,,lb
+2026-08-25,Sofia Alvarez,Goblet Squat,4,11,17.5,kg
+2026-08-25,Sofia Alvarez,Hip Thrust,3,8,52.5,kg
+2026-08-25,Sofia Alvarez,Lat Pulldown,4,9,37.5,kg
+2026-08-25,Sofia Alvarez,Lunge,3,11,,kg
+2026-08-26,Marcus Reed,Deadlift,3,12,235,lb
+2026-08-26,Marcus Reed,Overhead Press,3,11,100,lb
+2026-08-26,Marcus Reed,Barbell Row,3,8,140,lb
+2026-08-26,Marcus Reed,Pull-up,3,9,,lb
+2026-08-27,Maya Chen,Back Squat,4,8,105,lb
+2026-08-27,Maya Chen,Bench Press,4,11,70,lb
+2026-08-27,Maya Chen,Romanian Deadlift,4,11,105,lb
+2026-08-27,Maya Chen,Push-up,4,11,,lb
+2026-08-28,Marcus Reed,Deadlift,3,8,235,lb
+2026-08-28,Marcus Reed,Overhead Press,3,9,100,lb
+2026-08-28,Marcus Reed,Barbell Row,4,12,140,lb
+2026-08-28,Marcus Reed,Pull-up,3,10,,lb
+2026-08-29,Sofia Alvarez,Goblet Squat,3,8,17.5,kg
+2026-08-29,Sofia Alvarez,Hip Thrust,4,8,52.5,kg
+2026-08-29,Sofia Alvarez,Lat Pulldown,3,9,37.5,kg
+2026-08-29,Sofia Alvarez,Lunge,3,10,,kg
+2026-08-31,Maya Chen,Back Squat,3,9,105,lb
+2026-08-31,Maya Chen,Bench Press,4,10,70,lb
+2026-08-31,Maya Chen,Romanian Deadlift,4,12,105,lb
+2026-08-31,Maya Chen,Push-up,3,11,,lb
+2026-08-31,Marcus Reed,Deadlift,3,10,235,lb
+2026-08-31,Marcus Reed,Overhead Press,4,10,100,lb
+2026-08-31,Marcus Reed,Barbell Row,3,9,140,lb
+2026-08-31,Marcus Reed,Pull-up,4,12,,lb
+2026-09-01,Sofia Alvarez,Goblet Squat,3,10,17.5,kg
+2026-09-01,Sofia Alvarez,Hip Thrust,4,11,55,kg
+2026-09-01,Sofia Alvarez,Lat Pulldown,4,11,37.5,kg
+2026-09-01,Sofia Alvarez,Lunge,3,9,,kg
+2026-09-02,Marcus Reed,Deadlift,3,10,240,lb
+2026-09-02,Marcus Reed,Overhead Press,4,11,100,lb
+2026-09-02,Marcus Reed,Barbell Row,4,9,145,lb
+2026-09-02,Marcus Reed,Pull-up,4,10,,lb
+2026-09-03,Maya Chen,Back Squat,3,10,110,lb
+2026-09-03,Maya Chen,Bench Press,4,8,75,lb
+2026-09-03,Maya Chen,Romanian Deadlift,3,10,110,lb
+2026-09-03,Maya Chen,Push-up,3,12,,lb
+2026-09-04,Marcus Reed,Deadlift,3,9,240,lb
+2026-09-04,Marcus Reed,Overhead Press,4,9,100,lb
+2026-09-04,Marcus Reed,Barbell Row,3,12,145,lb
+2026-09-04,Marcus Reed,Pull-up,3,9,,lb
+2026-09-05,Sofia Alvarez,Goblet Squat,3,12,17.5,kg
+2026-09-05,Sofia Alvarez,Hip Thrust,3,11,55,kg
+2026-09-05,Sofia Alvarez,Lat Pulldown,3,9,37.5,kg
+2026-09-05,Sofia Alvarez,Lunge,3,12,,kg
+2026-09-07,Marcus Reed,Deadlift,3,9,240,lb
+2026-09-07,Marcus Reed,Overhead Press,3,10,100,lb
+2026-09-07,Marcus Reed,Barbell Row,4,11,145,lb
+2026-09-07,Marcus Reed,Pull-up,3,12,,lb
+2026-09-08,Sofia Alvarez,Goblet Squat,4,8,17.5,kg
+2026-09-08,Sofia Alvarez,Hip Thrust,3,11,55,kg
+2026-09-08,Sofia Alvarez,Lat Pulldown,3,8,37.5,kg
+2026-09-08,Sofia Alvarez,Lunge,3,10,,kg
+2026-09-09,Marcus Reed,Deadlift,3,8,240,lb
+2026-09-09,Marcus Reed,Overhead Press,4,10,100,lb
+2026-09-09,Marcus Reed,Barbell Row,3,9,145,lb
+2026-09-09,Marcus Reed,Pull-up,3,12,,lb
+2026-09-10,Maya Chen,Back Squat,3,9,110,lb
+2026-09-10,Maya Chen,Bench Press,4,12,75,lb
+2026-09-10,Maya Chen,Romanian Deadlift,4,12,110,lb
+2026-09-10,Maya Chen,Push-up,3,8,,lb
+2026-09-11,Marcus Reed,Deadlift,3,10,240,lb
+2026-09-11,Marcus Reed,Overhead Press,4,9,100,lb
+2026-09-11,Marcus Reed,Barbell Row,3,8,145,lb
+2026-09-11,Marcus Reed,Pull-up,3,9,,lb
+2026-09-12,Sofia Alvarez,Goblet Squat,3,12,17.5,kg
+2026-09-12,Sofia Alvarez,Hip Thrust,3,11,55,kg
+2026-09-12,Sofia Alvarez,Lat Pulldown,3,8,37.5,kg
+2026-09-12,Sofia Alvarez,Lunge,3,8,,kg
+2026-09-14,Maya Chen,Back Squat,4,8,110,lb
+2026-09-14,Maya Chen,Bench Press,3,12,75,lb
+2026-09-14,Maya Chen,Romanian Deadlift,3,12,110,lb
+2026-09-14,Maya Chen,Push-up,3,11,,lb
+2026-09-14,Marcus Reed,Deadlift,4,8,240,lb
+2026-09-14,Marcus Reed,Overhead Press,3,8,100,lb
+2026-09-14,Marcus Reed,Barbell Row,4,12,145,lb
+2026-09-14,Marcus Reed,Pull-up,3,12,,lb
+2026-09-15,Sofia Alvarez,Goblet Squat,4,8,17.5,kg
+2026-09-15,Sofia Alvarez,Hip Thrust,3,8,55,kg
+2026-09-15,Sofia Alvarez,Lat Pulldown,3,9,37.5,kg
+2026-09-15,Sofia Alvarez,Lunge,3,8,,kg
+2026-09-17,Maya Chen,Back Squat,4,9,110,lb
+2026-09-17,Maya Chen,Bench Press,3,9,75,lb
+2026-09-17,Maya Chen,Romanian Deadlift,4,8,110,lb
+2026-09-17,Maya Chen,Push-up,3,10,,lb
+2026-09-18,Marcus Reed,Deadlift,3,8,240,lb
+2026-09-18,Marcus Reed,Overhead Press,4,8,100,lb
+2026-09-18,Marcus Reed,Barbell Row,4,8,145,lb
+2026-09-18,Marcus Reed,Pull-up,3,9,,lb
+2026-09-19,Sofia Alvarez,Goblet Squat,3,10,17.5,kg
+2026-09-19,Sofia Alvarez,Hip Thrust,3,11,55,kg
+2026-09-19,Sofia Alvarez,Lat Pulldown,3,8,37.5,kg
+2026-09-19,Sofia Alvarez,Lunge,3,8,,kg
+2026-09-21,Marcus Reed,Deadlift,3,8,240,lb
+2026-09-21,Marcus Reed,Overhead Press,3,8,100,lb
+2026-09-21,Marcus Reed,Barbell Row,4,8,145,lb
+2026-09-21,Marcus Reed,Pull-up,4,8,,lb
+2026-09-22,Sofia Alvarez,Goblet Squat,4,8,17.5,kg
+2026-09-22,Sofia Alvarez,Hip Thrust,4,9,55,kg
+2026-09-22,Sofia Alvarez,Lat Pulldown,3,8,37.5,kg
+2026-09-22,Sofia Alvarez,Lunge,3,10,,kg
+2026-09-24,Maya Chen,Back Squat,4,9,110,lb
+2026-09-24,Maya Chen,Bench Press,3,8,75,lb
+2026-09-24,Maya Chen,Romanian Deadlift,4,12,110,lb
+2026-09-24,Maya Chen,Push-up,3,11,,lb
+2026-09-25,Marcus Reed,Deadlift,3,9,240,lb
+2026-09-25,Marcus Reed,Overhead Press,3,8,100,lb
+2026-09-25,Marcus Reed,Barbell Row,3,10,145,lb
+2026-09-25,Marcus Reed,Pull-up,3,9,,lb
+2026-09-26,Sofia Alvarez,Goblet Squat,3,10,17.5,kg
+2026-09-26,Sofia Alvarez,Hip Thrust,3,8,55,kg
+2026-09-26,Sofia Alvarez,Lat Pulldown,4,10,37.5,kg
+2026-09-26,Sofia Alvarez,Lunge,3,12,,kg
+2026-09-28,Maya Chen,Back Squat,4,9,110,lb
+2026-09-28,Maya Chen,Bench Press,3,8,75,lb
+2026-09-28,Maya Chen,Romanian Deadlift,4,11,110,lb
+2026-09-28,Maya Chen,Push-up,3,10,,lb
+2026-09-28,Marcus Reed,Deadlift,3,8,240,lb
+2026-09-28,Marcus Reed,Overhead Press,4,11,100,lb
+2026-09-28,Marcus Reed,Barbell Row,4,10,145,lb
+2026-09-28,Marcus Reed,Pull-up,4,10,,lb
+2026-09-29,Sofia Alvarez,Goblet Squat,3,8,17.5,kg
+2026-09-29,Sofia Alvarez,Hip Thrust,3,11,55,kg
+2026-09-29,Sofia Alvarez,Lat Pulldown,4,11,37.5,kg
+2026-09-29,Sofia Alvarez,Lunge,3,8,,kg
+2026-09-30,Marcus Reed,Deadlift,3,11,240,lb
+2026-09-30,Marcus Reed,Overhead Press,4,11,100,lb
+2026-09-30,Marcus Reed,Barbell Row,4,8,145,lb
+2026-09-30,Marcus Reed,Pull-up,3,11,,lb
+2026-10-02,Marcus Reed,Deadlift,3,12,250,lb
+2026-10-02,Marcus Reed,Overhead Press,3,10,105,lb
+2026-10-02,Marcus Reed,Barbell Row,3,10,150,lb
+2026-10-02,Marcus Reed,Pull-up,3,12,,lb
+2026-10-03,Sofia Alvarez,Goblet Squat,3,8,17.5,kg
+2026-10-03,Sofia Alvarez,Hip Thrust,3,12,55,kg
+2026-10-03,Sofia Alvarez,Lat Pulldown,4,10,40,kg
+2026-10-03,Sofia Alvarez,Lunge,3,8,,kg
+2026-10-05,Maya Chen,Back Squat,4,10,110,lb
+2026-10-05,Maya Chen,Bench Press,4,9,75,lb
+2026-10-05,Maya Chen,Romanian Deadlift,3,9,110,lb
+2026-10-05,Maya Chen,Push-up,4,12,,lb
+2026-10-06,Sofia Alvarez,Goblet Squat,4,9,17.5,kg
+2026-10-06,Sofia Alvarez,Hip Thrust,4,10,55,kg
+2026-10-06,Sofia Alvarez,Lat Pulldown,3,8,40,kg
+2026-10-06,Sofia Alvarez,Lunge,3,8,,kg
+2026-10-07,Marcus Reed,Deadlift,3,8,250,lb
+2026-10-07,Marcus Reed,Overhead Press,4,9,105,lb
+2026-10-07,Marcus Reed,Barbell Row,3,12,150,lb
+2026-10-07,Marcus Reed,Pull-up,3,11,,lb
+2026-10-08,Maya Chen,Back Squat,3,9,110,lb
+2026-10-08,Maya Chen,Bench Press,3,10,75,lb
+2026-10-08,Maya Chen,Romanian Deadlift,3,12,110,lb
+2026-10-08,Maya Chen,Push-up,3,11,,lb
+2026-10-09,Marcus Reed,Deadlift,3,8,250,lb
+2026-10-09,Marcus Reed,Overhead Press,3,12,105,lb
+2026-10-09,Marcus Reed,Barbell Row,3,9,150,lb
+2026-10-09,Marcus Reed,Pull-up,3,10,,lb
+2026-10-10,Sofia Alvarez,Goblet Squat,3,11,17.5,kg
+2026-10-10,Sofia Alvarez,Hip Thrust,4,8,55,kg
+2026-10-10,Sofia Alvarez,Lat Pulldown,4,9,40,kg
+2026-10-10,Sofia Alvarez,Lunge,3,8,,kg
+2026-10-12,Maya Chen,Back Squat,4,12,110,lb
+2026-10-12,Maya Chen,Bench Press,4,9,75,lb
+2026-10-12,Maya Chen,Romanian Deadlift,3,8,110,lb
+2026-10-12,Maya Chen,Push-up,3,10,,lb
+2026-10-12,Marcus Reed,Deadlift,4,10,250,lb
+2026-10-12,Marcus Reed,Overhead Press,4,8,105,lb
+2026-10-12,Marcus Reed,Barbell Row,3,12,150,lb
+2026-10-12,Marcus Reed,Pull-up,4,11,,lb
+2026-10-13,Sofia Alvarez,Goblet Squat,3,12,17.5,kg
+2026-10-13,Sofia Alvarez,Hip Thrust,4,8,55,kg
+2026-10-13,Sofia Alvarez,Lat Pulldown,3,9,40,kg
+2026-10-13,Sofia Alvarez,Lunge,3,11,,kg
+2026-10-14,Marcus Reed,Deadlift,3,12,250,lb
+2026-10-14,Marcus Reed,Overhead Press,4,11,105,lb
+2026-10-14,Marcus Reed,Barbell Row,4,12,150,lb
+2026-10-14,Marcus Reed,Pull-up,3,11,,lb
+2026-10-15,Maya Chen,Back Squat,4,8,110,lb
+2026-10-15,Maya Chen,Bench Press,3,8,75,lb
+2026-10-15,Maya Chen,Romanian Deadlift,4,9,110,lb
+2026-10-15,Maya Chen,Push-up,3,9,,lb
+2026-10-16,Marcus Reed,Deadlift,3,8,250,lb
+2026-10-16,Marcus Reed,Overhead Press,4,11,105,lb
+2026-10-16,Marcus Reed,Barbell Row,3,8,150,lb
+2026-10-16,Marcus Reed,Pull-up,4,10,,lb
+2026-10-19,Maya Chen,Back Squat,3,8,110,lb
+2026-10-19,Maya Chen,Bench Press,3,12,75,lb
+2026-10-19,Maya Chen,Romanian Deadlift,3,12,110,lb
+2026-10-19,Maya Chen,Push-up,4,9,,lb
+2026-10-20,Sofia Alvarez,Goblet Squat,4,9,17.5,kg
+2026-10-20,Sofia Alvarez,Hip Thrust,4,12,55,kg
+2026-10-20,Sofia Alvarez,Lat Pulldown,3,12,40,kg
+2026-10-20,Sofia Alvarez,Lunge,3,11,,kg
+2026-10-21,Marcus Reed,Deadlift,4,12,250,lb
+2026-10-21,Marcus Reed,Overhead Press,4,12,105,lb
+2026-10-21,Marcus Reed,Barbell Row,4,9,150,lb
+2026-10-21,Marcus Reed,Pull-up,3,9,,lb
+2026-10-22,Maya Chen,Back Squat,3,10,110,lb
+2026-10-22,Maya Chen,Bench Press,3,10,75,lb
+2026-10-22,Maya Chen,Romanian Deadlift,3,10,110,lb
+2026-10-22,Maya Chen,Push-up,4,8,,lb
+2026-10-23,Marcus Reed,Deadlift,3,10,250,lb
+2026-10-23,Marcus Reed,Overhead Press,3,10,105,lb
+2026-10-23,Marcus Reed,Barbell Row,3,12,150,lb
+2026-10-23,Marcus Reed,Pull-up,3,10,,lb
+2026-10-24,Sofia Alvarez,Goblet Squat,3,9,17.5,kg
+2026-10-24,Sofia Alvarez,Hip Thrust,3,9,55,kg
+2026-10-24,Sofia Alvarez,Lat Pulldown,4,11,40,kg
+2026-10-24,Sofia Alvarez,Lunge,3,11,,kg
+2026-10-26,Maya Chen,Back Squat,3,9,110,lb
+2026-10-26,Maya Chen,Bench Press,3,11,75,lb
+2026-10-26,Maya Chen,Romanian Deadlift,3,11,110,lb
+2026-10-26,Maya Chen,Push-up,4,9,,lb
+2026-10-26,Marcus Reed,Deadlift,3,10,250,lb
+2026-10-26,Marcus Reed,Overhead Press,3,12,105,lb
+2026-10-26,Marcus Reed,Barbell Row,4,10,150,lb
+2026-10-26,Marcus Reed,Pull-up,4,11,,lb
+2026-10-27,Sofia Alvarez,Goblet Squat,3,9,17.5,kg
+2026-10-27,Sofia Alvarez,Hip Thrust,3,10,55,kg
+2026-10-27,Sofia Alvarez,Lat Pulldown,3,9,40,kg
+2026-10-27,Sofia Alvarez,Lunge,3,12,,kg
+2026-10-28,Marcus Reed,Deadlift,3,10,250,lb
+2026-10-28,Marcus Reed,Overhead Press,3,10,105,lb
+2026-10-28,Marcus Reed,Barbell Row,4,12,150,lb
+2026-10-28,Marcus Reed,Pull-up,3,12,,lb
+2026-10-29,Maya Chen,Back Squat,3,12,110,lb
+2026-10-29,Maya Chen,Bench Press,3,10,75,lb
+2026-10-29,Maya Chen,Romanian Deadlift,3,8,110,lb
+2026-10-29,Maya Chen,Push-up,3,9,,lb
+2026-10-30,Marcus Reed,Deadlift,4,9,250,lb
+2026-10-30,Marcus Reed,Overhead Press,3,10,105,lb
+2026-10-30,Marcus Reed,Barbell Row,3,10,150,lb
+2026-10-30,Marcus Reed,Pull-up,4,8,,lb
+2026-11-02,Marcus Reed,Deadlift,3,10,255,lb
+2026-11-02,Marcus Reed,Overhead Press,4,12,105,lb
+2026-11-02,Marcus Reed,Barbell Row,4,8,150,lb
+2026-11-02,Marcus Reed,Pull-up,3,10,,lb
+2026-11-03,Sofia Alvarez,Goblet Squat,4,9,17.5,kg
+2026-11-03,Sofia Alvarez,Hip Thrust,3,12,57.5,kg
+2026-11-03,Sofia Alvarez,Lat Pulldown,4,10,40,kg
+2026-11-03,Sofia Alvarez,Lunge,4,12,,kg
+2026-11-05,Maya Chen,Back Squat,3,12,115,lb
+2026-11-05,Maya Chen,Bench Press,3,12,80,lb
+2026-11-05,Maya Chen,Romanian Deadlift,4,12,115,lb
+2026-11-05,Maya Chen,Push-up,3,11,,lb
+2026-11-06,Marcus Reed,Deadlift,3,9,255,lb
+2026-11-06,Marcus Reed,Overhead Press,3,9,105,lb
+2026-11-06,Marcus Reed,Barbell Row,4,10,150,lb
+2026-11-06,Marcus Reed,Pull-up,3,9,,lb
+2026-11-07,Sofia Alvarez,Goblet Squat,3,8,17.5,kg
+2026-11-07,Sofia Alvarez,Hip Thrust,3,9,57.5,kg
+2026-11-07,Sofia Alvarez,Lat Pulldown,3,12,40,kg
+2026-11-07,Sofia Alvarez,Lunge,4,9,,kg
+2026-11-09,Maya Chen,Back Squat,4,12,115,lb
+2026-11-09,Maya Chen,Bench Press,4,11,80,lb
+2026-11-09,Maya Chen,Romanian Deadlift,3,11,115,lb
+2026-11-09,Maya Chen,Push-up,3,11,,lb
+2026-11-09,Marcus Reed,Deadlift,3,9,255,lb
+2026-11-09,Marcus Reed,Overhead Press,3,11,105,lb
+2026-11-09,Marcus Reed,Barbell Row,4,8,150,lb
+2026-11-09,Marcus Reed,Pull-up,3,11,,lb
+2026-11-11,Marcus Reed,Deadlift,3,8,255,lb
+2026-11-11,Marcus Reed,Overhead Press,4,12,105,lb
+2026-11-11,Marcus Reed,Barbell Row,3,9,150,lb
+2026-11-11,Marcus Reed,Pull-up,3,10,,lb
+2026-11-13,Marcus Reed,Deadlift,3,12,255,lb
+2026-11-13,Marcus Reed,Overhead Press,3,9,105,lb
+2026-11-13,Marcus Reed,Barbell Row,3,8,150,lb
+2026-11-13,Marcus Reed,Pull-up,3,11,,lb
+2026-11-14,Sofia Alvarez,Goblet Squat,3,9,17.5,kg
+2026-11-14,Sofia Alvarez,Hip Thrust,4,8,57.5,kg
+2026-11-14,Sofia Alvarez,Lat Pulldown,4,10,40,kg
+2026-11-14,Sofia Alvarez,Lunge,3,12,,kg
+2026-11-16,Maya Chen,Back Squat,3,10,115,lb
+2026-11-16,Maya Chen,Bench Press,3,9,80,lb
+2026-11-16,Maya Chen,Romanian Deadlift,3,10,115,lb
+2026-11-16,Maya Chen,Push-up,3,8,,lb
+2026-11-16,Marcus Reed,Deadlift,3,10,255,lb
+2026-11-16,Marcus Reed,Overhead Press,3,10,105,lb
+2026-11-16,Marcus Reed,Barbell Row,3,8,150,lb
+2026-11-16,Marcus Reed,Pull-up,3,12,,lb
+2026-11-17,Sofia Alvarez,Goblet Squat,4,8,17.5,kg
+2026-11-17,Sofia Alvarez,Hip Thrust,3,12,57.5,kg
+2026-11-17,Sofia Alvarez,Lat Pulldown,3,12,40,kg
+2026-11-17,Sofia Alvarez,Lunge,3,8,,kg
+2026-11-18,Marcus Reed,Deadlift,3,12,255,lb
+2026-11-18,Marcus Reed,Overhead Press,3,9,105,lb
+2026-11-18,Marcus Reed,Barbell Row,3,12,150,lb
+2026-11-18,Marcus Reed,Pull-up,3,11,,lb
+2026-11-19,Maya Chen,Back Squat,3,8,115,lb
+2026-11-19,Maya Chen,Bench Press,3,8,80,lb
+2026-11-19,Maya Chen,Romanian Deadlift,4,11,115,lb
+2026-11-19,Maya Chen,Push-up,3,12,,lb
+2026-11-20,Marcus Reed,Deadlift,3,9,255,lb
+2026-11-20,Marcus Reed,Overhead Press,3,11,105,lb
+2026-11-20,Marcus Reed,Barbell Row,3,10,150,lb
+2026-11-20,Marcus Reed,Pull-up,3,11,,lb
+2026-11-21,Sofia Alvarez,Goblet Squat,3,11,17.5,kg
+2026-11-21,Sofia Alvarez,Hip Thrust,3,12,57.5,kg
+2026-11-21,Sofia Alvarez,Lat Pulldown,3,12,40,kg
+2026-11-21,Sofia Alvarez,Lunge,3,11,,kg
+2026-11-23,Marcus Reed,Deadlift,3,12,255,lb
+2026-11-23,Marcus Reed,Overhead Press,3,11,105,lb
+2026-11-23,Marcus Reed,Barbell Row,3,10,150,lb
+2026-11-23,Marcus Reed,Pull-up,4,12,,lb
+2026-11-25,Marcus Reed,Deadlift,3,12,255,lb
+2026-11-25,Marcus Reed,Overhead Press,3,10,105,lb
+2026-11-25,Marcus Reed,Barbell Row,3,9,150,lb
+2026-11-25,Marcus Reed,Pull-up,3,12,,lb
+2026-11-26,Maya Chen,Back Squat,3,8,115,lb
+2026-11-26,Maya Chen,Bench Press,3,11,80,lb
+2026-11-26,Maya Chen,Romanian Deadlift,3,12,115,lb
+2026-11-26,Maya Chen,Push-up,3,12,,lb
+2026-11-27,Marcus Reed,Deadlift,4,9,255,lb
+2026-11-27,Marcus Reed,Overhead Press,3,8,105,lb
+2026-11-27,Marcus Reed,Barbell Row,3,8,150,lb
+2026-11-27,Marcus Reed,Pull-up,4,9,,lb
+2026-11-28,Sofia Alvarez,Goblet Squat,4,8,17.5,kg
+2026-11-28,Sofia Alvarez,Hip Thrust,3,11,57.5,kg
+2026-11-28,Sofia Alvarez,Lat Pulldown,3,8,40,kg
+2026-11-28,Sofia Alvarez,Lunge,3,10,,kg
+2026-11-30,Maya Chen,Back Squat,4,9,115,lb
+2026-11-30,Maya Chen,Bench Press,3,10,80,lb
+2026-11-30,Maya Chen,Romanian Deadlift,3,10,115,lb
+2026-11-30,Maya Chen,Push-up,3,10,,lb
+2026-11-30,Marcus Reed,Deadlift,4,9,255,lb
+2026-11-30,Marcus Reed,Overhead Press,3,8,105,lb
+2026-11-30,Marcus Reed,Barbell Row,3,10,150,lb
+2026-11-30,Marcus Reed,Pull-up,4,11,,lb
