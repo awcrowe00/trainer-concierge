@@ -9,7 +9,12 @@
 | Unique constraints on imports and reports | The database stops duplicates even when two requests race | Code has to handle the conflict |
 | Consent is stored as a timestamp | Proves when a client agreed; empty means never text | Trainers must collect it |
 
-## Open: re-uploading an edited spreadsheet
+## 12/24/16
+| Decision | Why | Cost |
+|---|---|---|
+| We have to use npm  ci to set up the project| My tests passed locally but failed in CI, because the lockfile was missing Linux dependencies | We need to use a larger package-lock.json file
+
+## Decided: re-uploading an edited spreadsheet
 
 The content hash stops an identical file being imported twice. If the trainer fixes one
 typo and uploads again, the hash differs and every other row would count twice.
@@ -18,10 +23,8 @@ typo and uploads again, the hash differs and every other row would count twice.
 - **B. Match rows:** derive a key from date, client, exercise and order, then upsert.
 - **C. Sync:** treat the live spreadsheet as the source of truth and re-read it.
 
-Decision:
-Why:
-
-## 12/24/16
 | Decision | Why | Cost |
 |---|---|---|
-| We have to use npm  ci to set up the project| My tests passed locally but failed in CI, because the lockfile was missing Linux dependencies | We need to use a larger package-lock.json file
+| A. Replace rows only for clients in the file, within the dates the file covers. Do it in one transaction, after the trainer confirms a preview. | Matching rows breaks when the trainer corrects a field used in the key. Limiting it to clients in the file means a partial upload can't delete anyone else's history. Correcting a client's name leaves the old name behind, so the preview must list clients who have workouts in those dates but aren't in the file. | If a row that used to be valid now has a typo, its old version is deleted and nothing replaces it, so the total runs low. The trainer should see the errors before confirming - so that's kind of time consuming for the trainer
+
+## Open: NONE
