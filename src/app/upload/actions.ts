@@ -24,7 +24,7 @@ export async function previewUpload(formData: FormData): Promise<PreviewState> {
 
   const { entries, errors } = parseWorkouts(await file.text());
   const saved = await loadSavedWorkouts();
-  const plan = planImport(saved.entries, entries);
+  const plan = planImport(saved, entries);
 
   // Count per client, ignoring case, using the name as it's spelled in the new file.
   const clients = new Map<string, { name: string; removed: number; added: number }>();

@@ -17,10 +17,10 @@ export default function Page({ searchParams }: Props) {
 }
 
 async function Reports({ searchParams }: Props) {
-  const { entries, errors } = await loadSavedWorkouts();
+  const entries = await loadSavedWorkouts();
   const clients = [...new Set(entries.map((e) => e.client))].sort();
   const month = entries.map((e) => e.date.slice(0, 7)).sort().at(-1);
-  if (!month) return <main>No valid workouts in the spreadsheet.</main>;
+  if (!month) return <main>No saved workouts yet.</main>;
 
   const requested = (await searchParams).client;
   const client = clients.find((c) => c === requested) ?? clients[0];
@@ -60,18 +60,6 @@ async function Reports({ searchParams }: Props) {
             <dt>Bodyweight reps</dt>
             <dd>{report.bodyweightReps}</dd>
           </dl>
-          {errors.length > 0 && (
-            <>
-              <h2>Spreadsheet rows to fix</h2>
-              <ul>
-                {errors.map((e) => (
-                  <li key={e.sourceRow}>
-                    Row {e.sourceRow}: {e.message}
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}
         </section>
       </div>
     </main>

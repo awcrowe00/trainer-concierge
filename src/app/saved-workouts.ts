@@ -1,9 +1,13 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
-import { parseWorkouts } from "@/domain/parse-workouts";
+import { connection } from "next/server";
+import { getDb } from "@/db/client";
+import { trainers } from "@/db/schema";
+import { loadWorkouts } from "@/db/workouts";
+import type { WorkoutEntry } from "@/domain/parse-workouts";
 
-/** Stands in for the database. Next milestone: read the trainer's rows from Postgres. */
-export async function loadSavedWorkouts() {
-  const csv = await readFile(path.join(process.cwd(), "data/sample-workouts.csv"), "utf8");
-  return parseWorkouts(csv);
+/** The saved workouts for the only trainer. Once there's sign-in, use the signed-in trainer. */
+export async function loadSavedWorkouts(): Promise<WorkoutEntry[]> {
+  await connection(); // wait for a real visit, so `next build` never opens the database
+  const db = await getDb();
+  const [trainer] = await db.select({ id: trainers.id }).from(trainers).limit(1);
+  return trainer ? loadWorkouts(db, trainer.id) : [];
 }
