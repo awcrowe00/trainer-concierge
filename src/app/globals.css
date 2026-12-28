@@ -40,3 +40,4 @@ table { width: 100%; border-collapse: collapse; margin-top: 12px; }
 th, td { padding: 8px 0; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; }
 th:first-child { text-align: left; }
 tbody th { font-weight: 400; }
+.notice { border-left: 3px solid var(--bar); padding-left: 12px; margin-bottom: 20px; }

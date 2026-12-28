@@ -24,7 +24,7 @@ npm run db:check   # applies migrations to an in-memory Postgres
 - [x] Postgres schema and migrations, with a local database (PGlite) holding the sample data
 - [x] `pickComparison` in `src/domain/comparison.ts`
 - [x] Upload preview: what a new spreadsheet would add and replace
-- [ ] Save uploads to Postgres
+- [x] Save confirmed uploads to the database
 - [ ] Email assistant: classify and draft replies for approval
 - [ ] Calendar booking
 - [ ] Real SMS

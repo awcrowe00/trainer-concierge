@@ -35,3 +35,11 @@ it again. The unique content hash would have rejected that last upload.
 | Decision | Why | Cost |
 |---|---|---|
 | Allow it. The content hash and its unique constraint are removed. | Uploads replace rows, so a repeat can't double a total. The latest upload is assumed to be correct. | Two uploads at the same moment could still both add rows, so saving must handle one upload per trainer at a time. |
+
+## Decided: confirming an out-of-date preview
+
+Saved workouts can change between the preview and the confirm, for example in another tab.
+
+| Decision | Why | Cost |
+|---|---|---|
+| Save only if a fingerprint of the exact rows still matches the preview. Otherwise save nothing and show a new preview. | The trainer should never delete rows they weren't shown. Comparing counts would miss rows that were swapped. | The file is sent twice, and the trainer may occasionally have to confirm again. |

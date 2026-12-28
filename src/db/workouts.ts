@@ -4,7 +4,7 @@ import type { Db } from "./client";
 import { clients, workoutEntries } from "./schema";
 
 /** A trainer's saved workouts, in the same shape parseWorkouts returns, oldest first. */
-export async function loadWorkouts(db: Db, trainerId: string): Promise<WorkoutEntry[]> {
+export async function loadWorkouts(db: Pick<Db, "select">, trainerId: string): Promise<WorkoutEntry[]> {
   const rows = await db
     .select({
       sourceRow: workoutEntries.sourceRow,

@@ -1,18 +1,33 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState } from "react";
-import { type Preview, type PreviewState, previewUpload } from "./actions";
+import { type Preview, confirmUpload, previewUpload } from "./actions";
 
 // Next.js rejects requests over 1 MB, so stop larger files here with a clear message.
 const MAX_BYTES = 900_000;
 
-async function submit(_previous: PreviewState, formData: FormData): Promise<PreviewState> {
-  const file = formData.get("file");
-  if (file instanceof File && file.size > MAX_BYTES) return { error: "That file is too large. The limit is 900 KB." };
+// The file is kept with its preview, so Confirm sends the same file the trainer previewed.
+type State = { error: string } | { preview: Preview; file: File; outOfDate: boolean } | { savedRows: number } | null;
+
+async function submit(previous: State, formData: FormData): Promise<State> {
   try {
-    return await previewUpload(formData);
+    if (formData.get("intent") === "confirm" && previous && "preview" in previous) {
+      const { file, preview } = previous;
+      const approval = new FormData();
+      approval.set("file", file);
+      approval.set("fingerprint", preview.fingerprint);
+      const result = await confirmUpload(approval);
+      return "preview" in result ? { ...result, file, outOfDate: true } : result;
+    }
+
+    const file = formData.get("file");
+    if (!(file instanceof File)) return { error: "Choose a CSV file." };
+    if (file.size > MAX_BYTES) return { error: "That file is too large. The limit is 900 KB." };
+    const result = await previewUpload(formData);
+    return "preview" in result ? { ...result, file, outOfDate: false } : result;
   } catch {
-    return { error: "Something went wrong reading that file. Please try again." };
+    return { error: "Something went wrong. Please choose the file and preview it again." };
   }
 }
 
@@ -23,11 +38,33 @@ export function UploadForm() {
       <form action={formAction} className="upload">
         <label htmlFor="file">Workout spreadsheet (CSV)</label>
         <input id="file" name="file" type="file" accept=".csv,text/csv" required />
-        <button disabled={pending}>{pending ? "Checking…" : "Preview changes"}</button>
+        <button disabled={pending}>{pending ? "Working…" : "Preview changes"}</button>
       </form>
       <div aria-live="polite">
         {state && "error" in state && <p>{state.error}</p>}
-        {state && "preview" in state && <PreviewResult preview={state.preview} />}
+        {state && "savedRows" in state && (
+          <p>
+            Saved {state.savedRows.toLocaleString("en-US")} {state.savedRows === 1 ? "workout row" : "workout rows"}.{" "}
+            <Link href="/">See the reports</Link>
+          </p>
+        )}
+        {state && "preview" in state && (
+          <>
+            {state.outOfDate && (
+              <p className="notice">
+                Nothing was saved. Your saved workouts changed since this preview, so please check it again.
+              </p>
+            )}
+            <PreviewResult preview={state.preview} />
+            {state.preview.clients.length > 0 && (
+              <form action={formAction} className="upload">
+                <button name="intent" value="confirm" disabled={pending}>
+                  {pending ? "Working…" : "Confirm and save"}
+                </button>
+              </form>
+            )}
+          </>
+        )}
       </div>
     </>
   );
@@ -90,7 +127,7 @@ function PreviewResult({ preview: p }: { preview: Preview }) {
           </ul>
         </section>
       )}
-      <p className="hint">Preview only. Nothing has been saved.</p>
+      <p className="hint">Nothing from this file has been saved yet.</p>
     </div>
   );
 }
