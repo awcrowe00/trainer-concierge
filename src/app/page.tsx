@@ -1,11 +1,9 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import Link from "next/link";
 import { Suspense } from "react";
 import { pickComparison } from "@/domain/comparison";
 import { buildMessage, monthName } from "@/domain/message";
 import { buildMonthlyReport } from "@/domain/monthly-report";
-import { parseWorkouts } from "@/domain/parse-workouts";
+import { loadSavedWorkouts } from "./saved-workouts";
 import { VolumeChart } from "./volume-chart";
 
 type Props = { searchParams: Promise<{ client?: string }> };
@@ -19,9 +17,7 @@ export default function Page({ searchParams }: Props) {
 }
 
 async function Reports({ searchParams }: Props) {
-  // Next milestone: read this from Postgres after an upload instead of from the sample file.
-  const csv = await readFile(path.join(process.cwd(), "data/sample-workouts.csv"), "utf8");
-  const { entries, errors } = parseWorkouts(csv);
+  const { entries, errors } = await loadSavedWorkouts();
   const clients = [...new Set(entries.map((e) => e.client))].sort();
   const month = entries.map((e) => e.date.slice(0, 7)).sort().at(-1);
   if (!month) return <main>No valid workouts in the spreadsheet.</main>;
@@ -34,6 +30,9 @@ async function Reports({ searchParams }: Props) {
   return (
     <main>
       <h1>{monthName(month)} progress reports</h1>
+      <p>
+        <Link href="/upload">Upload a spreadsheet</Link>
+      </p>
       <nav aria-label="Clients">
         {clients.map((c) => (
           <Link key={c} href={`/?client=${encodeURIComponent(c)}`} aria-current={c === client ? "page" : undefined}>

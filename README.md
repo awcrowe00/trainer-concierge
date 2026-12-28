@@ -23,7 +23,8 @@ npm run db:check   # applies migrations to an in-memory Postgres
 - [x] CSV parsing, monthly totals, chart and message preview, using made-up data
 - [x] Postgres schema and first migration (the app does not use it yet)
 - [x] `pickComparison` in `src/domain/comparison.ts`
-- [ ] Spreadsheet upload, saved to Postgres
+- [x] Upload preview: what a new spreadsheet would add and replace
+- [ ] Save uploads to Postgres
 - [ ] Email assistant: classify and draft replies for approval
 - [ ] Calendar booking
 - [ ] Real SMS

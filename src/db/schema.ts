@@ -28,18 +28,13 @@ export const clients = pgTable(
   (t) => [uniqueIndex("clients_trainer_name").on(t.trainerId, sql`lower(${t.name})`)],
 );
 
-export const imports = pgTable(
-  "imports",
-  {
-    id: id(),
-    trainerId: uuid("trainer_id").notNull().references(() => trainers.id, { onDelete: "cascade" }),
-    fileName: text("file_name").notNull(),
-    contentHash: text("content_hash").notNull(),
-    createdAt: createdAt(),
-  },
-  // Uploading the identical file twice can't double a client's total.
-  (t) => [unique("imports_trainer_hash").on(t.trainerId, t.contentHash)],
-);
+// The same file may be uploaded again: an upload replaces rows, so it can't double a total.
+export const imports = pgTable("imports", {
+  id: id(),
+  trainerId: uuid("trainer_id").notNull().references(() => trainers.id, { onDelete: "cascade" }),
+  fileName: text("file_name").notNull(),
+  createdAt: createdAt(),
+});
 
 export const workoutEntries = pgTable(
   "workout_entries",

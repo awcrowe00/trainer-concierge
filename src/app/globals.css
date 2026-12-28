@@ -30,3 +30,13 @@ section ul { padding-left: 18px; }
 .chart .value { font-variant-numeric: tabular-nums; }
 .chart .label { color: var(--muted); }
 .chart .bar { width: 24px; background: var(--bar); border-radius: 4px 4px 0 0; margin: 2px 0 4px; }
+.upload { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin: 24px 0; }
+.upload label { font-weight: 600; }
+.upload input { max-width: 100%; font: inherit; }
+.upload button { font: inherit; padding: 8px 16px; border: 0; border-radius: 8px; background: var(--ink); color: var(--bg); cursor: pointer; }
+.upload button:disabled { opacity: 0.6; cursor: default; }
+.preview { display: grid; gap: 24px; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 8px 0; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; }
+th:first-child { text-align: left; }
+tbody th { font-weight: 400; }
