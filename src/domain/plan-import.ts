@@ -8,6 +8,7 @@ export type ImportPlan = {
 };
 
 /**
+ * Work out what uploading a new file would change. Nothing is deleted here.
  *
  * Rules (each has a test in plan-import.test.ts):
  *  1. toAdd is every incoming row.
@@ -23,23 +24,23 @@ export function planImport(
   saved: readonly WorkoutEntry[],
   incoming: readonly WorkoutEntry[],
 ): ImportPlan {
-  // Step 2. If incoming is empty, return three empty lists
+  // If incoming is empty, return three empty lists
   if (incoming.length === 0){
     return { toRemove: [], toAdd: [], missingClients: [] };
   }
-  // Step 3. Find the file's earliest and latest dates
+  // Find the file's earliest and latest dates
   const dates = incoming.map((e) => e.date);
   dates.sort();
   const earliest = dates[0];
   const latest = dates[dates.length - 1];
 
-  // Step 4. collect the client names
+  // Collect the client names
   const names = new Set(incoming.map((e) => e.client.toLowerCase()));
 
-  // Step 5. Keep only the saved rows inside those dates
+  // Keep only the saved rows inside those dates
   const inRange = saved.filter((e) => e.date >= earliest && e.date <= latest);
 
-  // Step 6. Split those rows: clients in the file go to toRemove, and the names of the others go to missingClients.
+  // Split those rows: clients in the file go to toRemove, and the names of the others go to missingClients.
 
   const toRemove = inRange.filter((e) => names.has(e.client.toLowerCase()));
 

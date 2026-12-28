@@ -27,4 +27,4 @@ typo and uploads again, the hash differs and every other row would count twice.
 |---|---|---|
 | A. Replace rows only for clients in the file, within the dates the file covers. Do it in one transaction, after the trainer confirms a preview. | Matching rows breaks when the trainer corrects a field used in the key. Limiting it to clients in the file means a partial upload can't delete anyone else's history. Correcting a client's name leaves the old name behind, so the preview must list clients who have workouts in those dates but aren't in the file. | If a row that used to be valid now has a typo, its old version is deleted and nothing replaces it, so the total runs low. The trainer should see the errors before confirming - so that's kind of time consuming for the trainer
 
-## Open: NONE
+## Open: A trainer uploads version 1, then version 2, then realizes version 1 was right and uploads it again. schema.ts blocks any file that's been uploaded before, so version 1 would be rejected, even though version 2 is what's saved.
