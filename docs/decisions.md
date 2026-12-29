@@ -43,3 +43,11 @@ Saved workouts can change between the preview and the confirm, for example in an
 | Decision | Why | Cost |
 |---|---|---|
 | Save only if a fingerprint of the exact rows still matches the preview. Otherwise save nothing and show a new preview. | The trainer should never delete rows they weren't shown. Comparing counts would miss rows that were swapped. | The file is sent twice, and the trainer may occasionally have to confirm again. |
+
+## Decided: how trainers sign in
+
+| Decision | Why | Cost |
+|---|---|---|
+| Sign in with Google, using Better Auth | No passwords to store or reset, and email and calendar features will need a Google account anyway | Every trainer needs a Google account |
+| Sessions are saved in the database | A session can be ended from the server | Every page load checks the database |
+| A new Google account gets its own empty trainer | Nobody sees another trainer's clients by default | Anyone Google lets through can create an account, so decide who is allowed before launch |

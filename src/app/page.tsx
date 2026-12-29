@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { Suspense } from "react";
+import { loadWorkouts } from "@/db/workouts";
 import { pickComparison } from "@/domain/comparison";
 import { buildMessage, monthName } from "@/domain/message";
 import { buildMonthlyReport } from "@/domain/monthly-report";
-import { loadSavedWorkouts } from "./saved-workouts";
+import { AccountBar } from "./account-bar";
+import { requireTrainer } from "./session";
 import { VolumeChart } from "./volume-chart";
 
 type Props = { searchParams: Promise<{ client?: string }> };
@@ -17,10 +19,21 @@ export default function Page({ searchParams }: Props) {
 }
 
 async function Reports({ searchParams }: Props) {
-  const entries = await loadSavedWorkouts();
+  const { db, trainerId, email } = await requireTrainer();
+  const entries = await loadWorkouts(db, trainerId);
   const clients = [...new Set(entries.map((e) => e.client))].sort();
   const month = entries.map((e) => e.date.slice(0, 7)).sort().at(-1);
-  if (!month) return <main>No saved workouts yet.</main>;
+  if (!month) {
+    return (
+      <main>
+        <AccountBar email={email} />
+        <h1>No saved workouts yet</h1>
+        <p>
+          <Link href="/upload">Upload a spreadsheet</Link>
+        </p>
+      </main>
+    );
+  }
 
   const requested = (await searchParams).client;
   const client = clients.find((c) => c === requested) ?? clients[0];
@@ -29,6 +42,7 @@ async function Reports({ searchParams }: Props) {
 
   return (
     <main>
+      <AccountBar email={email} />
       <h1>{monthName(month)} progress reports</h1>
       <p>
         <Link href="/upload">Upload a spreadsheet</Link>

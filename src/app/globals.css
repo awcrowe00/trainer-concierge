@@ -41,3 +41,5 @@ th, td { padding: 8px 0; border-bottom: 1px solid var(--line); text-align: right
 th:first-child { text-align: left; }
 tbody th { font-weight: 400; }
 .notice { border-left: 3px solid var(--bar); padding-left: 12px; margin-bottom: 20px; }
+.account { display: flex; justify-content: flex-end; align-items: center; gap: 12px; margin-bottom: 20px; color: var(--muted); font-size: 14px; }
+.account button { font: inherit; color: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; }

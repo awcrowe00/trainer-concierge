@@ -2,9 +2,10 @@
 
 import { revalidatePath } from "next/cache";
 import { planFingerprint, saveImport } from "@/db/save-import";
+import { loadWorkouts } from "@/db/workouts";
 import { type RowError, parseWorkouts } from "@/domain/parse-workouts";
 import { type ImportPlan, planImport } from "@/domain/plan-import";
-import { currentTrainer, loadSavedWorkouts } from "../saved-workouts";
+import { findTrainer } from "../session";
 
 export type Preview = {
   fileName: string;
@@ -18,26 +19,33 @@ export type Preview = {
 export type PreviewResult = { error: string } | { preview: Preview };
 export type ConfirmResult = PreviewResult | { savedRows: number };
 
-// Before these use real client data, check in both that the trainer is signed in.
+// Actions can be called directly, without the page, so each one checks the sign-in itself.
+const SIGNED_OUT = { error: "You're signed out. Reload the page to sign in again." };
 
 /** Reads the uploaded file and describes what it would change. Saves nothing. */
 export async function previewUpload(formData: FormData): Promise<PreviewResult> {
+  const trainer = await findTrainer();
+  if (!trainer) return SIGNED_OUT;
+
   const file = formData.get("file");
   if (!(file instanceof File) || file.size === 0) return { error: "Choose a CSV file that isn't empty." };
 
   const { entries, errors } = parseWorkouts(await file.text());
-  const plan = planImport(await loadSavedWorkouts(), entries);
+  const plan = planImport(await loadWorkouts(trainer.db, trainer.trainerId), entries);
   return { preview: describePlan(file.name, plan, errors) };
 }
 
 /** Saves the file if its preview is still accurate. If not, saves nothing and returns a new preview. */
 export async function confirmUpload(formData: FormData): Promise<ConfirmResult> {
+  const trainer = await findTrainer();
+  if (!trainer) return SIGNED_OUT;
+
   const file = formData.get("file");
   const approved = formData.get("fingerprint");
   if (!(file instanceof File) || typeof approved !== "string") return { error: "Choose the file again." };
 
   const { entries, errors } = parseWorkouts(await file.text());
-  const { db, trainerId } = await currentTrainer();
+  const { db, trainerId } = trainer;
   const { saved, plan } = await saveImport(db, { trainerId, fileName: file.name, entries, approved });
   if (!saved) return { preview: describePlan(file.name, plan, errors) };
 

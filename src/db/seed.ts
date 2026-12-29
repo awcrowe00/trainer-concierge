@@ -4,6 +4,8 @@ import { parseWorkouts } from "../domain/parse-workouts";
 import type { Db } from "./client";
 import { clients, imports, trainers, workoutEntries } from "./schema";
 
+export const SAMPLE_EMAIL = "trainer@example.com";
+
 /** Fills an empty database with one made-up trainer and the sample workouts. */
 export async function seedSampleData(db: Db): Promise<void> {
   const existing = await db.select({ id: trainers.id }).from(trainers).limit(1);
@@ -15,7 +17,7 @@ export async function seedSampleData(db: Db): Promise<void> {
   await db.transaction(async (tx) => {
     const [trainer] = await tx
       .insert(trainers)
-      .values({ name: "Sample Trainer", email: "trainer@example.com" })
+      .values({ name: "Sample Trainer", email: SAMPLE_EMAIL })
       .returning();
     const [upload] = await tx.insert(imports).values({ trainerId: trainer.id, fileName }).returning();
 
